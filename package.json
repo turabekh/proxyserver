@@ -1,0 +1,25 @@
+{
+  "name": "webos-cloud-proxy",
+  "version": "1.0.0",
+  "description": "Cloud proxy server for LG WebOS TV remote control",
+  "main": "webos-cloud-proxy.js",
+  "scripts": {
+    "start": "node webos-cloud-proxy.js",
+    "dev": "node webos-cloud-proxy.js"
+  },
+  "dependencies": {
+    "ws": "^8.14.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "webos",
+    "lg-tv",
+    "remote-control",
+    "websocket",
+    "proxy"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
